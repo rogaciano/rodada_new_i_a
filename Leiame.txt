@@ -1,0 +1,3 @@
+node ace legacy:inspect	Verifica conexão MySQL legada
+node ace legacy:import	Importa dados incrementalmente
+node ace legacy:refresh	migrate:fresh + importação completa
